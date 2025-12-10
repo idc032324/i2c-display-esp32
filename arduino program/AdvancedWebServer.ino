@@ -33,8 +33,8 @@ String bgColor = "#CCCCCC";
 String btnColor = "#4CAF50"; // Standard Buttonfarbe
 
 // ---------------------- WLAN ----------------------
-const char* ssid = "WLAN-7B7476";
-const char* password = "12012602194519542104";
+const char* ssid = "wifissid";
+const char* password = "wifipasword";
 
 // ---------------------- HTML ----------------------
 void handleRoot() {
