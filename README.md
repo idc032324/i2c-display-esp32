@@ -5,4 +5,4 @@ you need
 esp32 (wifi)
 i2c liquid display
 a cklockmodule like the DS1307 v03 
-pleas enter wifi seid and paswort in scriptline :
+pleas enter wifi seid and paswort in scriptline :36/37
